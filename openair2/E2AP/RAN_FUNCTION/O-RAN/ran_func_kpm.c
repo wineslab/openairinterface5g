@@ -445,6 +445,7 @@ static const char* kpm_node_meas_du[] = {
 
 static const char* kpm_node_meas_gnb[] = {
   "CARR.PDSCHMCSDist",
+  "RRC.ConnMean",
   NULL,
 };
 
